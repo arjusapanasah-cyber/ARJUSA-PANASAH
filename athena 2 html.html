@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Kopi Athena</title>
+    <link rel="stylesheet" href="css 2 athena.css">
+</head>
+<body>
+
+<header>
+    <h1>☕ ATHENA COFFEE AND ROASTERY</h1>
+    <p>100% ARABICA </p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#promo">Promo</a>
+    <a href="#tentang">Tentang Kami</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="home" class="hero">
+    <div>
+        <h2>Good Coffee, Good Mood!</h2>
+        <p>Sejarah panjang tentang kedai kopi ini, anak muda 20 th yang mempunyai pengalaman di bidang kopi 1 tahun, lalu ia 
+            terus belajar hal baru menambah wawasan tentang ilmu perkopian, sampai saatnya dia berhasil membuka sebuah coffe shop
+            tempat dimana manusia bisa sharing bersama kopi.</p>
+        <a href="#menu" class="tombol">Pesan Sekarang</a>
+    </div>
+</section>
+
+<section class="keunggulan">
+    <div>☕<h3>Biji Kopi Berkualitas</h3><p>Aceh gayo,Papua wameni,Solok radjo</p></div>
+    <div>❤️<h3>ASK BARISTA JUZZ</h3><p>OWNER</p></div>
+    <div>🚚<h3>Pelayanan Cepat</h3><p>Pesanan siap dinikmati</p></div>
+</section>
+
+<section id="menu">
+    <h2>☕ Menu Favorit Kami</h2>
+    <p class="subjudul">Temukan minuman favoritmu di Athena Coffee</p>
+
+    <div class="container">
+
+        <div class="produk">
+            <span class="label">BEST SELLER</span>
+            <img src="Espresso High Strength Professional Flavouring_.jpg" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Kopi hitam dengan rasa kuat.</p>
+            <h4>Rp18.000</h4>
+            <button onclick="pesan('Espresso',18000)">+ Pesan</button>
+        </div>
+
+        <div class="produk">
+            <span class="label">FAVORIT</span>
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Perpaduan kopi dan susu lembut.</p>
+            <h4>Rp25.000</h4>
+            <button onclick="pesan('Cappuccino',25000)">+ Pesan</button>
+        </div>
+
+        <div class="produk">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Cafe Latte">
+            <h3>Cafe Latte</h3>
+            <p>Kopi susu yang creamy.</p>
+            <h4>Rp27.000</h4>
+            <button onclick="pesan('Cafe Latte',27000)">+ Pesan</button>
+        </div>
+
+        <div class="produk">
+            <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=500" alt="Caramel Macchiato">
+            <h3>Caramel Macchiato</h3>
+            <p>Manisnya karamel dan kopi.</p>
+            <h4>Rp30.000</h4>
+            <button onclick="pesan('Caramel Macchiato',30000)">+ Pesan</button>
+        </div>
+
+        <div class="produk">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=500" alt="Matcha Latte">
+            <h3>Matcha Latte</h3>
+            <p>Matcha segar dengan susu.</p>
+            <h4>Rp28.000</h4>
+            <button onclick="pesan('Matcha Latte',28000)">+ Pesan</button>
+        </div>
+
+        <div class="produk">
+            <img src="Decadent Dairy-Free Chocolate Mousse – Rich, Smooth & Delicious!.jpg" alt="Chocolate">
+            <h3>Chocolate</h3>
+            <p>Cokelat manis dan nikmat.</p>
+            <h4>Rp25.000</h4>
+            <button onclick="pesan('Chocolate',25000)">+ Pesan</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="promo" class="promo">
+    <h2>🎉 PROMO SPESIAL ATHENA!</h2>
+    <h3>Diskon 20% untuk pembelian 2 minuman</h3>
+    <p>Nikmati kopi favorit bersama temanmu.</p>
+    <a href="#menu" class="tombol">Lihat Menu</a>
+</section>
+
+<section id="keranjang">
+    <h2>🛒 Keranjang Belanja</h2>
+    <p id="hasil">Belum ada pesanan.</p>
+    <h3 id="total">Total: Rp0</h3>
+    <button onclick="resetKeranjang()">Kosongkan Keranjang</button>
+</section>
+
+<section class="testimoni">
+    <h2>💬 Kata Pelanggan Kami</h2>
+    <div class="container">
+        <div class="ulasan">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Kopinya enak, tempatnya nyaman!"</p>
+            <b>- gibran dan teman teman</b>
+        </div>
+        <div class="ulasan">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Cappuccinonya jadi favorit saya."</p>
+            <b>-manusia setengah ultramen</b>
+        </div>
+        <div class="ulasan">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Harga terjangkau dan rasanya mantap."</p>
+            <b>- hamba allah</b>
+        </div>
+    </div>
+</section>
+
+<section id="tentang">
+    <h2>Tentang Athena Coffee</h2>
+    <p>Kedai Kopi Athena hadir untuk memberikan pengalaman
+    menikmati kopi berkualitas dengan harga terjangkau.
+    Kami percaya bahwa secangkir kopi dapat membuat
+    hari menjadi lebih menyenangkan.</p>
+</section>
+
+<section id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p>📍 Kedai Kopi Athena</p>
+    <p>📞 0812-3456-7890</p>
+    <p>📷 Instagram: @athenacoffee</p>
+</section>
+
+<footer>
+    <h2>☕ ATHENA COFFEE</h2>
+    <p>Fresh Coffee, Happy Moments</p>
+    <p>© 2026 Kedai Kopi Athena. All Rights Reserved.</p>
+</footer>
+
+<script src="java script athena.js"></script>
+</body>
+</html>

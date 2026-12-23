@@ -1,0 +1,292 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f1e8;
+    color: #432719;
+}
+
+header {
+    background: #432719;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+nav {
+    background: #70472f;
+    padding: 17px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd69b;
+}
+
+.hero {
+    min-height: 400px;
+    background:
+    linear-gradient(#0008,#0008),
+    url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1400");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.tombol {
+    display: inline-block;
+    background: #c18a50;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tombol:hover {
+    background: #8b572f;
+}
+
+.keunggulan {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 35px 15px;
+    background: white;
+    gap: 20px;
+}
+
+.keunggulan div {
+    font-size: 30px;
+}
+
+.keunggulan h3 {
+    font-size: 17px;
+    margin: 10px;
+}
+
+.keunggulan p {
+    font-size: 13px;
+    color: #888;
+}
+
+#menu {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+#menu h2, .testimoni h2 {
+    font-size: 32px;
+}
+
+.subjudul {
+    margin: 12px 0 30px;
+    color: #888;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.produk {
+    position: relative;
+    width: 280px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0001;
+    transition: .3s;
+}
+
+.produk:hover {
+    transform: translateY(-8px);
+}
+
+.produk img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.produk h3 {
+    margin: 12px 0;
+}
+
+.produk p {
+    color: #888;
+    font-size: 14px;
+}
+
+.produk h4 {
+    color: #a66b35;
+    font-size: 18px;
+    margin: 12px;
+}
+
+.label {
+    position: absolute;
+    top: 23px;
+    left: 22px;
+    background: #a66b35;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+}
+
+button {
+    background: #65412b;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c18a50;
+}
+
+.promo {
+    text-align: center;
+    padding: 55px 15px;
+    background: #543523;
+    color: white;
+}
+
+.promo h2 {
+    color: #ffd69b;
+    margin-bottom: 15px;
+}
+
+.promo h3, .promo p {
+    margin-bottom: 15px;
+}
+
+#keranjang {
+    text-align: center;
+    padding: 45px 15px;
+    background: white;
+}
+
+#keranjang h2 {
+    margin-bottom: 20px;
+}
+
+#keranjang h3 {
+    margin: 15px;
+}
+
+.testimoni {
+    text-align: center;
+    padding: 55px 7%;
+}
+
+.ulasan {
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #0001;
+}
+
+.ulasan h3 {
+    margin-bottom: 15px;
+}
+
+.ulasan p {
+    margin-bottom: 15px;
+    color: #777;
+}
+
+#tentang {
+    background: #e8d6c2;
+    padding: 55px 15%;
+    text-align: center;
+}
+
+#tentang p {
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+#kontak {
+    text-align: center;
+    padding: 45px;
+    background: white;
+}
+
+#kontak p {
+    margin: 12px;
+}
+
+footer {
+    text-align: center;
+    background: #432719;
+    color: white;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .keunggulan {
+        flex-direction: column;
+    }
+
+    .produk {
+        width: 100%;
+    }
+}
